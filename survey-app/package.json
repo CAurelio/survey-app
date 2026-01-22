@@ -1,7 +1,7 @@
 {
   "name": "survey-app",
   "version": "0.0.1",
-  "description": "This app surveys students about their job interest.",
+  "description": "This app surveys students about their job interests",
   "productName": "BAHS Student Job Survey",
   "author": "Cindy <cindyaurelio5@gmail.com>",
   "type": "module",

@@ -1,6 +1,6 @@
 # BAHS Student Job Survey (survey-app)
 
-This app surveys students about their job interest.
+This app surveys students about their job interests
 
 ## Install the dependencies
 
